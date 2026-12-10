@@ -1,0 +1,1506 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#"
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:gufo="http://purl.org/nemo/gufo#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#avaliacao_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:label xml:lang="pt">Avaliação do software de triagem</rdfs:label>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Alpha"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#resultado_1"/>
+    <complianceAssessmentHasQualityAnalyst rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#analista_1"/>
+    <complianceAssessmentHasEthicsCommittee rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#comite_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd282a1c46d5468cb27e2e5b58a9b863">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#establishes_1"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legislation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasQualityAnalyst">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#QualityAnalyst"/>
+    <rdfs:label xml:lang="pt">tem analista de qualidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com analista de qualidade.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0683a667d4ae4f7ab941158068ed803e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Framework"/>
+    <rdf:rest rdf:nodeID="N013a6fb676a4492cbe40ac4b37cc5e0b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#CriterionApplicability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:subClassOf rdf:nodeID="Nc86737b7f1a34eb7b5074e5d339b4a2a"/>
+    <rdfs:subClassOf rdf:nodeID="Na2b458c698a8440e98aeff75483e7214"/>
+    <rdfs:label xml:lang="en">Criterion Applicability</rdfs:label>
+    <rdfs:label xml:lang="pt">Aplicabilidade do critério</rdfs:label>
+    <rdfs:comment xml:lang="pt">Relator que vincula um critério ético a um domínio.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5336813bf5da4dcfbe5ecc46a0dc4684">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Privacy"/>
+    <rdf:rest rdf:nodeID="N2e28c10f37f24e59b794f9587abe2fe3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5df13132c684434fbc9561ed9216bf11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N4db38ff34b27463bb0fb69aaef18cd0d"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba4cfd7ed8ec4842bf5c6007585ad6e9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N3aa405f7be374bd087375bbd0576d1f4"/>
+    <owl:someValuesFrom rdf:nodeID="Nfc7487676c0c4b72b8036cfcf9f8f1dc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17728219845b4bb4aba26ff78d435057">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Medium"/>
+    <rdf:rest rdf:nodeID="Na9cf79d6bc004fd3896beb23d5bc6731"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GovernanceTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization"/>
+    <rdfs:label xml:lang="en">Governance Team</rdfs:label>
+    <rdfs:label xml:lang="pt">Equipe de governança</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de organização responsável pela governança de IA.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4be45f06d6454e23a59fa7f9e0556fc0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#wasCreatedIn"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareGeneration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c3ce1d54f3b4998884f52f4bbe1bccc">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#TaskAutomation"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naada51c7b3f44e978fb68ce8814d8cb4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N7f4ae2fbbfd7419993b000b43a75bd3e"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceResult">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="Nf01446f5b28f43f7ab25e483d17d0bd1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:label xml:lang="en">Compliance Result</rdfs:label>
+    <rdfs:label xml:lang="pt">Resultado de conformidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Modo intrínseco que expressa o resultado de uma avaliação (cumprido ou violado).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicsCommitteeAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N17e9c7086a21422ea7589d3c281663d9"/>
+    <rdfs:label xml:lang="en">Ethics-Committee Assessment</rdfs:label>
+    <rdfs:label xml:lang="pt">Avaliação com comitê de ética</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade que envolve um comitê de ética como avaliador (CQ10).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Audiovisual">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdfs:label xml:lang="en">Audiovisual</rdfs:label>
+    <rdfs:label xml:lang="pt">Audiovisual</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral: produção audiovisual.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:subClassOf rdf:nodeID="N132aa03ed1584ae3af40f270523588a7"/>
+    <rdfs:subClassOf rdf:nodeID="N5662cdf15d55491090b2f591b4443e46"/>
+    <rdfs:subClassOf rdf:nodeID="N72a73dfd55184e69909817e974e00237"/>
+    <rdfs:subClassOf rdf:nodeID="N12f1b9477aa9419b9a3ea3a5f728a600"/>
+    <rdfs:label xml:lang="en">Compliance Assessment</rdfs:label>
+    <rdfs:label xml:lang="pt">Avaliação de conformidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Relator que conecta o software gerado, a IA generativa de origem, o avaliador e o resultado da conformidade.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareGeneration"/>
+    <rdfs:label xml:lang="pt">Geração do software de blog</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Healthcare">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdfs:label xml:lang="en">Healthcare</rdfs:label>
+    <rdfs:label xml:lang="pt">Saúde</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio setorial de saúde.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#appraiserHasEthicalCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="pt">avaliador tem critério</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético considerado por um avaliador.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#crit_privacidade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Privacy"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ApplicableCriterion"/>
+    <rdfs:label xml:lang="pt">Privacidade (critério)</rdfs:label>
+    <ethicalCriterionHasAiGeneratedSoftware rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+    <establishes_1 rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#LGPD"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareDeveloper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional"/>
+    <rdfs:label xml:lang="en">Software Developer</rdfs:label>
+    <rdfs:label xml:lang="pt">Desenvolvedor de software</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de profissional que desenvolve software.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legislation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument"/>
+    <rdfs:label xml:lang="en">Legislation</rdfs:label>
+    <rdfs:label xml:lang="pt">Legislação</rdfs:label>
+    <rdfs:comment xml:lang="pt">Instrumento normativo de natureza legal.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdfs:label xml:lang="en">Legal</rdfs:label>
+    <rdfs:label xml:lang="pt">Jurídico</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio setorial jurídico.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#applicableIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ApplicableCriterion"/>
+    <rdfs:label xml:lang="en">applicable in</rdfs:label>
+    <rdfs:label xml:lang="pt">aplicável em</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio ao qual um critério é aplicável.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Medium">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+    <rdfs:label xml:lang="en">Medium</rdfs:label>
+    <rdfs:label xml:lang="pt">Médio</rdfs:label>
+    <rdfs:comment xml:lang="pt">Nível de risco médio.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9e74a9175544c7a9e1e459d892d4dd3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb169540d9c8a4ca8bba44aaad453f6d7">
+    <rdf:first rdf:nodeID="Ncb12c6e8faf14602abc7aeb546ee298b"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Financial">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdfs:label xml:lang="en">Financial</rdfs:label>
+    <rdfs:label xml:lang="pt">Financeiro</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio setorial financeiro.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#IssuingInstrument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument"/>
+    <rdfs:subClassOf rdf:nodeID="Na58e8bab6a9442eabd2e2c3b881c5c17"/>
+    <rdfs:label xml:lang="en">Issuing Instrument</rdfs:label>
+    <rdfs:label xml:lang="pt">Instrumento emissor</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel do instrumento normativo que estabelece um critério.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasSoftwareEngineer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareEngineer"/>
+    <rdfs:label xml:lang="pt">tem engenheiro</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com engenheiro de software.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ViolatingAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N244718ce87bb4a7ca939a4d266042e15"/>
+    <rdfs:label xml:lang="en">Violating Assessment</rdfs:label>
+    <rdfs:label xml:lang="pt">Avaliação com violação</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade cujo resultado é 'Violado' (CQ8).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#TaskAutomation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdfs:label xml:lang="en">Task Automation</rdfs:label>
+    <rdfs:label xml:lang="pt">Automação de tarefas</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral: automação de tarefas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#risco_beta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Low"/>
+    <rdfs:label xml:lang="pt">Risco baixo da IA Beta</rdfs:label>
+    <gufo:inheresIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Beta"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RegulatoryBody">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization"/>
+    <rdfs:label xml:lang="en">Regulatory Body</rdfs:label>
+    <rdfs:label xml:lang="pt">Órgão regulador</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de organização com função regulatória.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AssessedSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N7203c56e9be44d76b6fc77f2f2088baa"/>
+    <rdfs:label xml:lang="en">Assessed Software</rdfs:label>
+    <rdfs:label xml:lang="pt">Software avaliado</rdfs:label>
+    <rdfs:comment xml:lang="pt">Software gerado por IA que é mediado por ao menos uma avaliação de conformidade (CQ9).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#establishes">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EstablishedCriterion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#IssuingInstrument"/>
+    <rdfs:label xml:lang="pt">estabelece (instrumento emissor)</rdfs:label>
+    <rdfs:label xml:lang="en">establishes (issuing instrument)</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério estabelecido por um instrumento emissor.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="N848e2f5db824449a840384c4c5b4348f"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="N4be45f06d6454e23a59fa7f9e0556fc0"/>
+    <rdfs:label xml:lang="en">AI-Generated Software</rdfs:label>
+    <rdfs:label xml:lang="pt">Software gerado por IA</rdfs:label>
+    <rdfs:comment xml:lang="pt">Software cujo código foi produzido, total ou parcialmente, por uma IA generativa. É o objeto da validação ética e técnica.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#QualityAnalyst">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional"/>
+    <rdfs:subClassOf rdf:nodeID="N751f2daf637a49a59567f055375f74d3"/>
+    <rdfs:label xml:lang="en">Quality Analyst</rdfs:label>
+    <rdfs:label xml:lang="pt">Analista de qualidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de profissional que analisa a qualidade do software.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#analista_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#QualityAnalyst"/>
+    <rdfs:label xml:lang="pt">Analista de qualidade 1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Compliant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="en">Compliant</rdfs:label>
+    <rdfs:label xml:lang="pt">Conforme</rdfs:label>
+    <rdfs:comment xml:lang="pt">Fase do software gerado por IA que atende aos critérios éticos aplicáveis avaliados.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicsCommittee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization"/>
+    <rdfs:label xml:lang="en">Ethics Committee</rdfs:label>
+    <rdfs:label xml:lang="pt">Comitê de ética</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de organização que avalia questões éticas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N28f5b33cf844441283c6db7ec68260b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareGeneration"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde561961cdf542ca93b6bf40bd48e3be">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdf:rest rdf:nodeID="N96df52e4443644319761003e91a39ef9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nacabcb0d1f814d43b840674bae6eb887">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb311e2771c6440849a27b1a319bd62de"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f4ae2fbbfd7419993b000b43a75bd3e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdf:rest rdf:nodeID="Na06f2a13d31843f09a59d0ed10036756"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12f1b9477aa9419b9a3ea3a5f728a600">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AppliedSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="en">Applied Software</rdfs:label>
+    <rdfs:label xml:lang="pt">Software aplicado</rdfs:label>
+    <rdfs:comment xml:lang="pt">Software gerado por IA que está em uso em um domínio de aplicação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EstablishedCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:subClassOf rdf:nodeID="Nd7e6c2532aa54125a6fba7b7e689476b"/>
+    <rdfs:label xml:lang="en">Established Criterion</rdfs:label>
+    <rdfs:label xml:lang="pt">Critério estabelecido</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel do critério ético estabelecido por um instrumento normativo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5662cdf15d55491090b2f591b4443e46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasQualityAnalyst"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#QualityAnalyst"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Education">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdfs:label xml:lang="en">Education</rdfs:label>
+    <rdfs:label xml:lang="pt">Educação</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio setorial de educação.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#LegislationBasedCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nd9228db689ac40dc8940cc5fffe11eeb"/>
+    <rdfs:label xml:lang="en">Legislation-Based Criterion</rdfs:label>
+    <rdfs:label xml:lang="pt">Critério de origem legal</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético estabelecido por uma legislação (CQ3, CQ4).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Framework">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legislation"/>
+    <rdfs:label xml:lang="en">Framework</rdfs:label>
+    <rdfs:label xml:lang="pt">Framework</rdfs:label>
+    <rdfs:comment xml:lang="pt">Instrumento normativo não legal, como guia ou estrutura de boas práticas.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N56ba995ec0694d28a63aa4af55cb7ef9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N5ab87c151ae144dea6d70f0e744f2abb"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N174f251d5696428da0de9675a9575eac">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Audiovisual"/>
+    <rdf:rest rdf:nodeID="N5a0c623770b44835b42bb382c3c86943"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NIST_AI_RMF">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Framework"/>
+    <rdfs:label xml:lang="pt">NIST AI Risk Management Framework 1.0</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8d253252421043e9b32c4a57fd2fafe0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Ned16f125c140404195a7303c9947005f"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ViolatingAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc1cae0b0c26f431592af2bb4c718889d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nbfe8621b318a4f3d9384e5ec5fa00411"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#DomainApplication"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncef997418bc54d8f89a0e8544744e1e6">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdf:rest rdf:nodeID="N11b6363f373a48c0a020728bd6512821"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3ca900f2e8724aa4b4b04abe3f57fb5d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdf:rest rdf:nodeID="Ne1f7cb936b2047e6a45641135a5c5af7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser"/>
+    <rdfs:label xml:lang="en">Professional</rdfs:label>
+    <rdfs:label xml:lang="pt">Profissional</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliador pessoa física.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6e9cc31a793413eb61df6493d1b283f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser"/>
+    <rdf:rest rdf:nodeID="Nb169540d9c8a4ca8bba44aaad453f6d7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N061c70cf8637448ba30c4f2ee0ffdfb7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#High"/>
+    <rdf:rest rdf:nodeID="Neaa188bdfd4d49a68cc8b2746fd22f38"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ContentGeneration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdfs:label xml:lang="en">Content Generation</rdfs:label>
+    <rdfs:label xml:lang="pt">Geração de conteúdo</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral: geração de conteúdo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser"/>
+    <owl:disjointWith rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional"/>
+    <rdfs:label xml:lang="en">Organization</rdfs:label>
+    <rdfs:label xml:lang="pt">Organização</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliador pessoa jurídica ou coletivo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8106f116ad694251b8c5cf8e8d734c45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N174f251d5696428da0de9675a9575eac"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb24d1fa866547fa975b142cbf8eda51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2b458c698a8440e98aeff75483e7214">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fulfilled">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceResult"/>
+    <rdfs:label xml:lang="en">Fulfilled</rdfs:label>
+    <rdfs:label xml:lang="pt">Cumprido</rdfs:label>
+    <rdfs:comment xml:lang="pt">Fase do resultado de conformidade em que o critério foi atendido.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#High">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+    <rdfs:label xml:lang="en">High</rdfs:label>
+    <rdfs:label xml:lang="pt">Alto</rdfs:label>
+    <rdfs:comment xml:lang="pt">Nível de risco alto.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf01446f5b28f43f7ab25e483d17d0bd1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Na0f2f5c5f41d44b0ab8b12bd7be77cb9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6eb5e3b4a60d422f9471a81a936b2169">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nd1fcd36635794084b18a5b9c9625a8f8"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#CriterionApplicability"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Privacy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="en">Privacy</rdfs:label>
+    <rdfs:label xml:lang="pt">Privacidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético de privacidade.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#FrameworkBasedCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N5bcd76d1d7da44c3a2ddf65340c19525"/>
+    <rdfs:label xml:lang="en">Framework-Based Criterion</rdfs:label>
+    <rdfs:label xml:lang="pt">Critério de origem em framework</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético estabelecido por um framework (CQ3, CQ4).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#IndividualAppraiser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Nac9bb6cffc324f0d952b0c1e9ca217d0"/>
+    <rdfs:label xml:lang="en">Individual Appraiser</rdfs:label>
+    <rdfs:label xml:lang="pt">Avaliador individual</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliador que não é organização, isto é, profissional. Classifica Professional e seus papéis (CQ10).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne91f7c3bac004db0b1c0b914cfb1c538">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasEthicsCommittee"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicsCommittee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf99b9cd287064d458b96986d46eeaef6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nb63d8e7d95694fa7bd0678b19df5367a"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasGovernanceTeam">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GovernanceTeam"/>
+    <rdfs:label xml:lang="pt">tem equipe de governança</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com equipe de governança.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#risco_alfa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#High"/>
+    <rdfs:label xml:lang="pt">Risco alto da IA Alfa</rdfs:label>
+    <gufo:inheresIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Alpha"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N848e2f5db824449a840384c4c5b4348f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N31b0143b96474e1da81bfb7c4473c352"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb311e2771c6440849a27b1a319bd62de">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdf:rest rdf:nodeID="N3a6c2c6b41364b158874b711e34fa43b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N31b0143b96474e1da81bfb7c4473c352">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Compliant"/>
+    <rdf:rest rdf:nodeID="N1217f3e9645f463db9d742da8433c090"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#DomainApplication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:subClassOf rdf:nodeID="N9bc124b3627c48fe866937c91b0f747d"/>
+    <rdfs:subClassOf rdf:nodeID="Nfb239ad45186466b80bad135f9454724"/>
+    <rdfs:label xml:lang="en">Domain Application</rdfs:label>
+    <rdfs:label xml:lang="pt">Aplicação em domínio</rdfs:label>
+    <rdfs:comment xml:lang="pt">Relator que vincula um software a um domínio.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N72a73dfd55184e69909817e974e00237">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceResult"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ApplicableCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="en">Applicable Criterion</rdfs:label>
+    <rdfs:label xml:lang="pt">Critério aplicável</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético aplicável a um domínio.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N97fc2459bb7443b5b25bd04fa3153d7f">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Education"/>
+    <rdf:rest rdf:nodeID="N93e522f6b9a947da958e6b83b26a0ec5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c3ae517ea8f4f6e91a2dd3b3a9376d5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Accountability"/>
+    <rdf:rest rdf:nodeID="N51dab0c5ab31492ca95a04e19ee1808c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasRegulatoryBody">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RegulatoryBody"/>
+    <rdfs:label xml:lang="pt">tem órgão regulador</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com órgão regulador.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="N502e2c1723d04ae88b598dca57861fb1"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#IntrinsicMode"/>
+    <rdfs:subClassOf rdf:nodeID="Nd6e631dc8afa49e7a1fc66d17ea36f0b"/>
+    <rdfs:label xml:lang="en">Risk Level</rdfs:label>
+    <rdfs:label xml:lang="pt">Nível de risco</rdfs:label>
+    <rdfs:comment xml:lang="pt">Modo intrínseco da IA generativa que expressa o nível de risco associado.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7dfec44e94c04499a53eca1bde3e2334">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N347745eb2d63418e8a7fdd174ce19283">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nea3d17fb59bd4d04bda891ea5ae01bb2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N132aa03ed1584ae3af40f270523588a7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasEthicsCommittee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicsCommittee"/>
+    <rdfs:label xml:lang="pt">tem comitê de ética</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com comitê de ética.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Accountability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="en">Accountability</rdfs:label>
+    <rdfs:label xml:lang="pt">Responsabilização</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético de responsabilização.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#RoleMixin"/>
+    <owl:equivalentClass rdf:nodeID="N8106f116ad694251b8c5cf8e8d734c45"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="N6eb5e3b4a60d422f9471a81a936b2169"/>
+    <rdfs:subClassOf rdf:nodeID="Nc1cae0b0c26f431592af2bb4c718889d"/>
+    <rdfs:label xml:lang="en">Domain</rdfs:label>
+    <rdfs:label xml:lang="pt">Domínio</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de aplicação do software gerado. Determina quais critérios éticos são aplicáveis.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="N07f26ee82a88408f97c701ec5b851314"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">Ethical Criterion</rdfs:label>
+    <rdfs:label xml:lang="pt">Critério ético</rdfs:label>
+    <rdfs:comment xml:lang="pt">Requisito ético a ser verificado no software gerado por IA.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#LGPD">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legislation"/>
+    <rdfs:label xml:lang="pt">Lei Geral de Proteção de Dados (Lei 13.709/2018)</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N23032765a77f4d0b9fec92475959a7df">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N01eb2a64803e4812819738000c6215dd"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareEngineer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional"/>
+    <rdfs:label xml:lang="en">Software Engineer</rdfs:label>
+    <rdfs:label xml:lang="pt">Engenheiro de software</rdfs:label>
+    <rdfs:comment xml:lang="pt">Papel de profissional que projeta e engenha software.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#establishes_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument"/>
+    <rdfs:label xml:lang="pt">estabelece (instrumento normativo)</rdfs:label>
+    <rdfs:label xml:lang="en">establishes (normative instrument)</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético estabelecido por um instrumento normativo.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N502e2c1723d04ae88b598dca57861fb1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Ne6bb7592838f48dabe34ed33115ad652"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ethicalCriterionHasAiGeneratedSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="pt">critério tem software</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético associado a um software gerado por IA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N48acf793897749229998020b6d723c67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#establishes_1"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Framework"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Alpha">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+    <rdfs:label xml:lang="pt">IA generativa Alfa (fictícia)</rdfs:label>
+    <gufo:participatedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N737883648e1c48cc99f2aff9e7cc5d4b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdf:rest rdf:nodeID="Nb494fd5ee98245948c70180b6d28d9df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">Industry</rdfs:label>
+    <rdfs:label xml:lang="pt">Setor</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio setorial, em geral regulado.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareGeneration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#EventType"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Event"/>
+    <rdfs:subClassOf rdf:nodeID="Naccc0f1406264b1790d2e825bf664e2c"/>
+    <rdfs:subClassOf rdf:nodeID="Nf99b9cd287064d458b96986d46eeaef6"/>
+    <rdfs:label xml:lang="en">Software Generation</rdfs:label>
+    <rdfs:label xml:lang="pt">Geração de software</rdfs:label>
+    <rdfs:comment xml:lang="pt">Evento em que uma IA generativa produz um software.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac8fd44b94d04262b66e04c4648517ca">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdf:rest rdf:nodeID="N5c2483e9383949c1bab84fb50407aebd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_blog">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AppliedSoftware"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Compliant"/>
+    <rdfs:label xml:lang="pt">Software gerador de posts (fictício)</rdfs:label>
+    <gufo:wasCreatedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Beta">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+    <rdfs:label xml:lang="pt">IA generativa Beta (fictícia)</rdfs:label>
+    <gufo:participatedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="N3632f0ef527a4f7199f35663987596ec"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">Normative Instrument</rdfs:label>
+    <rdfs:label xml:lang="pt">Instrumento normativo</rdfs:label>
+    <rdfs:comment xml:lang="pt">Documento que estabelece critérios éticos para sistemas de IA: legislação ou framework.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#aplicabilidade_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#CriterionApplicability"/>
+    <rdfs:label xml:lang="pt">Aplicabilidade da privacidade à saúde</rdfs:label>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#dominio_saude"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#crit_privacidade"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb239ad45186466b80bad135f9454724">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Category"/>
+    <owl:equivalentClass rdf:nodeID="Ne169929241cb415ca58dcb543e22c06e"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="N23032765a77f4d0b9fec92475959a7df"/>
+    <rdfs:label xml:lang="en">Appraiser</rdfs:label>
+    <rdfs:label xml:lang="pt">Avaliador</rdfs:label>
+    <rdfs:comment xml:lang="pt">Agente que avalia a conformidade do software gerado: profissional ou organização.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareGeneration"/>
+    <rdfs:label xml:lang="pt">Geração do software de triagem</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#uses_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Appraiser"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="en">uses</rdfs:label>
+    <rdfs:label xml:lang="pt">usa</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliador usa software gerado por IA.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N370a75ad99134df9a62a148325ded6d9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EstablishedCriterion"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#HighRiskGenerativeAI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N56ba995ec0694d28a63aa4af55cb7ef9"/>
+    <rdfs:label xml:lang="en">High-Risk Generative AI</rdfs:label>
+    <rdfs:label xml:lang="pt">IA generativa de risco alto ou crítico</rdfs:label>
+    <rdfs:comment xml:lang="pt">IA generativa que possui um nível de risco Alto ou Crítico (CQ11).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3aa405f7be374bd087375bbd0576d1f4">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naccc0f1406264b1790d2e825bf664e2c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Ndd5c4133a2154ef0814fdf81476691be"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nced029111204466a928b2fee36e6d941">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#IssuingInstrument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:subClassOf rdf:nodeID="N28f5b33cf844441283c6db7ec68260b4"/>
+    <rdfs:subClassOf rdf:nodeID="N5df13132c684434fbc9561ed9216bf11"/>
+    <rdfs:label xml:lang="en">Generative AI</rdfs:label>
+    <rdfs:label xml:lang="pt">IA generativa</rdfs:label>
+    <rdfs:comment xml:lang="pt">Sistema de IA generativa capaz de produzir artefatos de software a partir de instruções. Participa do evento de geração e porta um nível de risco.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NonConformingSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Naada51c7b3f44e978fb68ce8814d8cb4"/>
+    <rdfs:label xml:lang="en">Non-Conforming Software</rdfs:label>
+    <rdfs:label xml:lang="pt">Software não conforme</rdfs:label>
+    <rdfs:comment xml:lang="pt">Software gerado por IA mediado por ao menos uma avaliação com resultado 'Violado' (CQ8, CQ9).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Transparency">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="en">Transparency</rdfs:label>
+    <rdfs:label xml:lang="pt">Transparência</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético de transparência.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NonCompliant">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="en">Non-Compliant</rdfs:label>
+    <rdfs:label xml:lang="pt">Não conforme</rdfs:label>
+    <rdfs:comment xml:lang="pt">Fase do software gerado por IA que viola ao menos um critério ético aplicável.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne3e590042d5e44df80daeffaf807fdc1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Violated"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nad212c25bc694e0c9f918eab9fb6a092">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Violated"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:imports rdf:resource="http://purl.org/nemo/gufo#"/>
+    <dct:title xml:lang="pt">Ontologia de Conformidade Ética de Software Gerado por IA</dct:title>
+    <dct:description xml:lang="pt">Ontologia de domínio (OntoUML/UFO, serializada em OWL via gUFO) sobre validação ética de software gerado por IA generativa.</dct:description>
+    <dct:creator>José Neto</dct:creator>
+    <dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-09</dct:created>
+    <owl:versionInfo>0.2</owl:versionInfo>
+    <dct:language>pt-BR</dct:language>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <owl:equivalentClass rdf:nodeID="Nef42806fdab84ee9b3fdc0291c20e662"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#FunctionalComplex"/>
+    <rdfs:label xml:lang="en">General</rdfs:label>
+    <rdfs:label xml:lang="pt">Uso geral</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral, não setorial.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeAct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Kind"/>
+    <rdfs:subClassOf rdf:resource="http://purl.org/nemo/gufo#Relator"/>
+    <rdfs:subClassOf rdf:nodeID="N370a75ad99134df9a62a148325ded6d9"/>
+    <rdfs:subClassOf rdf:nodeID="N7dfec44e94c04499a53eca1bde3e2334"/>
+    <rdfs:subClassOf rdf:nodeID="Nced029111204466a928b2fee36e6d941"/>
+    <rdfs:subClassOf rdf:nodeID="N518202ba7517419fa4815b6201568f30"/>
+    <rdfs:label xml:lang="en">Normative Act</rdfs:label>
+    <rdfs:label xml:lang="pt">Ato normativo</rdfs:label>
+    <rdfs:comment xml:lang="pt">Relator que vincula o instrumento normativo ao critério estabelecido.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Violated">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Phase"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceResult"/>
+    <rdfs:label xml:lang="en">Violated</rdfs:label>
+    <rdfs:label xml:lang="pt">Violado</rdfs:label>
+    <rdfs:comment xml:lang="pt">Fase do resultado de conformidade em que o critério foi violado.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RegulatedDomain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="N222a3d1be99443e2b5790c83ceb687a8"/>
+    <rdfs:label xml:lang="en">Regulated Domain</rdfs:label>
+    <rdfs:label xml:lang="pt">Domínio setorial</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio que também é um setor da indústria (saúde, financeiro, jurídico, educação). Classifica as subclasses primitivas correspondentes (CQ6, CQ7).</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N751f2daf637a49a59567f055375f74d3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nef8a475e1c864e5885abb97ed74492ed"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3beb64ea64a46d6a27c8cb1b04fc809">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N503c9eab76de40e8a7b99e51f09357d3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareDevelopment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#Role"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdfs:label xml:lang="en">Software Development</rdfs:label>
+    <rdfs:label xml:lang="pt">Desenvolvimento de software</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral: desenvolvimento de software.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c2483e9383949c1bab84fb50407aebd">
+    <rdf:first rdf:nodeID="Ne91f7c3bac004db0b1c0b914cfb1c538"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#comite_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicsCommittee"/>
+    <rdfs:label xml:lang="pt">Comitê de ética 1</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N33b3a2c6096d4bac828c7f146858f447">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareDevelopment"/>
+    <rdf:rest rdf:nodeID="Nd272443987184abf8cb1701eaa084f37"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GeneralPurposeDomain">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:equivalentClass rdf:nodeID="Na70d62b2284440a5badce52aead91d55"/>
+    <rdfs:label xml:lang="en">General-Purpose Domain</rdfs:label>
+    <rdfs:label xml:lang="pt">Domínio de uso geral</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio de uso geral (desenvolvimento de software, automação, audiovisual, geração de conteúdo). Classifica as subclasses primitivas correspondentes.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+    <dct:description xml:lang="pt">Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente.</dct:description>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfadb3cd220744fd9b7acebfe6d2af805">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="Nb5d3be126d174a23ad21cb563057e7eb"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5a0c623770b44835b42bb382c3c86943">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ContentGeneration"/>
+    <rdf:rest rdf:nodeID="N97fc2459bb7443b5b25bd04fa3153d7f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd435a0e3390a445bb4d8b656bcd555bc">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#High"/>
+    <rdf:rest rdf:nodeID="N17728219845b4bb4aba26ff78d435057"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Low">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+    <rdfs:label xml:lang="en">Low</rdfs:label>
+    <rdfs:label xml:lang="pt">Baixo</rdfs:label>
+    <rdfs:comment xml:lang="pt">Nível de risco baixo.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c1f34bdff6341e28fad1ca84bb91b73">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legal"/>
+    <rdf:rest rdf:nodeID="N33b3a2c6096d4bac828c7f146858f447"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a6c2c6b41364b158874b711e34fa43b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne6bb7592838f48dabe34ed33115ad652">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Critical"/>
+    <rdf:rest rdf:nodeID="Neec9fd870df644f3813197e985100753"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Critical">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#RiskLevel"/>
+    <rdfs:label xml:lang="en">Critical</rdfs:label>
+    <rdfs:label xml:lang="pt">Crítico</rdfs:label>
+    <rdfs:comment xml:lang="pt">Nível de risco crítico.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N82a2b4f14bb74c02b2e84092926760e7">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Healthcare"/>
+    <rdf:rest rdf:nodeID="N4c1f34bdff6341e28fad1ca84bb91b73"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb494fd5ee98245948c70180b6d28d9df">
+    <rdf:first rdf:nodeID="Nad212c25bc694e0c9f918eab9fb6a092"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#resultado_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Violated"/>
+    <rdfs:label xml:lang="pt">Resultado: violado</rdfs:label>
+    <toValidate rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+    <gufo:inheresIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#dominio_conteudo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ContentGeneration"/>
+    <rdfs:label xml:lang="pt">Domínio geração de conteúdo</rdfs:label>
+    <appliedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_blog"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na9cf79d6bc004fd3896beb23d5bc6731">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Low"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd272443987184abf8cb1701eaa084f37">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#TaskAutomation"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfe55a010aac74b3b95243581d34c8af1">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Audiovisual"/>
+    <rdf:rest rdf:nodeID="Na845dea54d7a4202b446a7dc0cc6c631"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AppliedSoftware"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NonCompliant"/>
+    <rdfs:label xml:lang="pt">Software de triagem clínica (fictício)</rdfs:label>
+    <gufo:wasCreatedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#geracao_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc277054b77ad4c34a5c4dff22107cc77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf475fafc845f4e7d804eee22ccef6b3d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fairness">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#SubKind"/>
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#EthicalCriterion"/>
+    <rdfs:label xml:lang="en">Fairness</rdfs:label>
+    <rdfs:label xml:lang="pt">Equidade</rdfs:label>
+    <rdfs:comment xml:lang="pt">Critério ético de equidade.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1d0ba122a0e4d8495ed5ffb61541a41">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NonCompliant"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb33a7a6254744e180835ce2d43dec2a">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Transparency"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4db38ff34b27463bb0fb69aaef18cd0d">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf475fafc845f4e7d804eee22ccef6b3d">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Compliant"/>
+    <rdf:rest rdf:nodeID="Ne1d0ba122a0e4d8495ed5ffb61541a41"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd9228db689ac40dc8940cc5fffe11eeb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ncef997418bc54d8f89a0e8544744e1e6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8dc1313c254c4684ae64b77292df6590">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb5d3be126d174a23ad21cb563057e7eb">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef8a475e1c864e5885abb97ed74492ed">
+    <owl:inverseOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasQualityAnalyst"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#avaliacao_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:label xml:lang="pt">Avaliação do software de blog</rdfs:label>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_blog"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenAI_Beta"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#resultado_2"/>
+    <complianceAssessmentHasQualityAnalyst rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#analista_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#dominio_saude">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Healthcare"/>
+    <rdfs:label xml:lang="pt">Domínio saúde</rdfs:label>
+    <appliedIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+    <applicableIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#crit_privacidade"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neec9fd870df644f3813197e985100753">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#High"/>
+    <rdf:rest rdf:nodeID="N98053b5901e84be9aa692a36ce145b12"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#complianceAssessmentHasSoftwareDeveloper">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceAssessment"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareDeveloper"/>
+    <rdfs:label xml:lang="pt">tem desenvolvedor</rdfs:label>
+    <rdfs:comment xml:lang="pt">Avaliação de conformidade com desenvolvedor de software.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N518202ba7517419fa4815b6201568f30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeInstrument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c1d2535932a4089a086724afca68b3e">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Professional"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N662c92062cd147fd8f36c7ed37c4255a">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nea3d17fb59bd4d04bda891ea5ae01bb2">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fulfilled"/>
+    <rdf:rest rdf:nodeID="Nbcdc30144ee14b2288d66fd3f631c74c"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#toValidate">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ComplianceResult"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdfs:label xml:lang="en">to validate</rdfs:label>
+    <rdfs:label xml:lang="pt">para validar</rdfs:label>
+    <rdfs:comment xml:lang="pt">Resultado de conformidade relativo ao software validado.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#appliedIn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://purl.org/nemo/gufo#MaterialRelationshipType"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdfs:range rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AppliedSoftware"/>
+    <rdfs:label xml:lang="en">applied in</rdfs:label>
+    <rdfs:label xml:lang="pt">aplicado em</rdfs:label>
+    <rdfs:comment xml:lang="pt">Domínio em que um software está aplicado.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7203c56e9be44d76b6fc77f2f2088baa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nec85cddcbc674edf85c1d1c88576f5e9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#resultado_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fulfilled"/>
+    <rdfs:label xml:lang="pt">Resultado: cumprido</rdfs:label>
+    <toValidate rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_blog"/>
+    <gufo:inheresIn rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_blog"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93e522f6b9a947da958e6b83b26a0ec5">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Financial"/>
+    <rdf:rest rdf:nodeID="N82a2b4f14bb74c02b2e84092926760e7"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#crit_transparencia">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Transparency"/>
+    <rdfs:label xml:lang="pt">Transparência (critério)</rdfs:label>
+    <establishes_1 rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NIST_AI_RMF"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N07f26ee82a88408f97c701ec5b851314">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N4c3ae517ea8f4f6e91a2dd3b3a9376d5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd6e631dc8afa49e7a1fc66d17ea36f0b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#inheresIn"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N222a3d1be99443e2b5790c83ceb687a8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N81e39d746ffc4ba18994d8b446ff48a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12bfca7ef88f4b2d84c19faf94becd96">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Industry"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd1fcd36635794084b18a5b9c9625a8f8">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc86737b7f1a34eb7b5074e5d339b4a2a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ApplicableCriterion"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bc124b3627c48fe866937c91b0f747d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AppliedSoftware"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N01eb2a64803e4812819738000c6215dd">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5b3851f64c884aba9946bd14d45f8f82">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization"/>
+    <rdf:rest rdf:nodeID="N6c1d2535932a4089a086724afca68b3e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9ca867f315341a1abbf24f5fd295979">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Privacy"/>
+    <rdf:rest rdf:nodeID="Ncb33a7a6254744e180835ce2d43dec2a"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17e9c7086a21422ea7589d3c281663d9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nac8fd44b94d04262b66e04c4648517ca"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N51dab0c5ab31492ca95a04e19ee1808c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fairness"/>
+    <rdf:rest rdf:nodeID="N5336813bf5da4dcfbe5ecc46a0dc4684"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#crit_equidade">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fairness"/>
+    <rdfs:label xml:lang="pt">Equidade (critério)</rdfs:label>
+    <establishes_1 rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NIST_AI_RMF"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6765878fcabc4d2899947ce8ae885118">
+    <rdf:first rdf:nodeID="Nfadb3cd220744fd9b7acebfe6d2af805"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na06f2a13d31843f09a59d0ed10036756">
+    <rdf:first rdf:nodeID="N8d253252421043e9b32c4a57fd2fafe0"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na0f2f5c5f41d44b0ab8b12bd7be77cb9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fulfilled"/>
+    <rdf:rest rdf:nodeID="Ne3e590042d5e44df80daeffaf807fdc1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1217f3e9645f463db9d742da8433c090">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NonCompliant"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb12c6e8faf14602abc7aeb546ee298b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:complementOf rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Organization"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e28c10f37f24e59b794f9587abe2fe3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Transparency"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N96df52e4443644319761003e91a39ef9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#General"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neaa188bdfd4d49a68cc8b2746fd22f38">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Critical"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98053b5901e84be9aa692a36ce145b12">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Low"/>
+    <rdf:rest rdf:nodeID="N43036a872ca9496caf5cf9c23ccdb7ce"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N03219ac9cc524eeabaa42e1ef75ad797">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Fairness"/>
+    <rdf:rest rdf:nodeID="Ne9ca867f315341a1abbf24f5fd295979"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef42806fdab84ee9b3fdc0291c20e662">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nfe55a010aac74b3b95243581d34c8af1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3632f0ef527a4f7199f35663987596ec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N0683a667d4ae4f7ab941158068ed803e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbfe8621b318a4f3d9384e5ec5fa00411">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne1f7cb936b2047e6a45641135a5c5af7">
+    <rdf:first rdf:nodeID="N48acf793897749229998020b6d723c67"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N07c0e2224b5f471f87db2aabf90f5fe1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N668b1933457e402b8bd7f32e2deabd44"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na845dea54d7a4202b446a7dc0cc6c631">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#ContentGeneration"/>
+    <rdf:rest rdf:nodeID="N5f102e2f3929496b800f3a83832c62a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N11b6363f373a48c0a020728bd6512821">
+    <rdf:first rdf:nodeID="Ndd282a1c46d5468cb27e2e5b58a9b863"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N244718ce87bb4a7ca939a4d266042e15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N737883648e1c48cc99f2aff9e7cc5d4b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N013a6fb676a4492cbe40ac4b37cc5e0b">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Legislation"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#aplicacao_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#DomainApplication"/>
+    <rdfs:label xml:lang="pt">Aplicação do software de triagem</rdfs:label>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#dominio_saude"/>
+    <gufo:mediates rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#sw_triagem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na70d62b2284440a5badce52aead91d55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nde561961cdf542ca93b6bf40bd48e3be"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nac9bb6cffc324f0d952b0c1e9ca217d0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd6e9cc31a793413eb61df6493d1b283f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5ab87c151ae144dea6d70f0e744f2abb">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+    <rdf:rest rdf:nodeID="Nb3a62460b3a648d38e17657f87dc2013"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb3a62460b3a648d38e17657f87dc2013">
+    <rdf:first rdf:nodeID="Nba4cfd7ed8ec4842bf5c6007585ad6e9"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbcdc30144ee14b2288d66fd3f631c74c">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Violated"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfc7487676c0c4b72b8036cfcf9f8f1dc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N061c70cf8637448ba30c4f2ee0ffdfb7"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa70f177cec245de80a132402a682cd8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N8dc1313c254c4684ae64b77292df6590"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#GenerativeAI"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81e39d746ffc4ba18994d8b446ff48a3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Domain"/>
+    <rdf:rest rdf:nodeID="N12bfca7ef88f4b2d84c19faf94becd96"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned16f125c140404195a7303c9947005f">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N17c2a0f2a9f44cc69c85d1bbc977009f">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#mediates"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nec85cddcbc674edf85c1d1c88576f5e9">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#AIGeneratedSoftware"/>
+    <rdf:rest rdf:nodeID="N6765878fcabc4d2899947ce8ae885118"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na58e8bab6a9442eabd2e2c3b881c5c17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N17c2a0f2a9f44cc69c85d1bbc977009f"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeAct"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7e6c2532aa54125a6fba7b7e689476b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:nodeID="N662c92062cd147fd8f36c7ed37c4255a"/>
+    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#NormativeAct"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5bcd76d1d7da44c3a2ddf65340c19525">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3ca900f2e8724aa4b4b04abe3f57fb5d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne169929241cb415ca58dcb543e22c06e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N5b3851f64c884aba9946bd14d45f8f82"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N43036a872ca9496caf5cf9c23ccdb7ce">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Medium"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N668b1933457e402b8bd7f32e2deabd44">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Critical"/>
+    <rdf:rest rdf:nodeID="Nd435a0e3390a445bb4d8b656bcd555bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f102e2f3929496b800f3a83832c62a3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#SoftwareDevelopment"/>
+    <rdf:rest rdf:nodeID="N5c3ce1d54f3b4998884f52f4bbe1bccc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb63d8e7d95694fa7bd0678b19df5367a">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#wasCreatedIn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N503c9eab76de40e8a7b99e51f09357d3">
+    <rdf:first rdf:resource="http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#Accountability"/>
+    <rdf:rest rdf:nodeID="N03219ac9cc524eeabaa42e1ef75ad797"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd5c4133a2154ef0814fdf81476691be">
+    <owl:inverseOf rdf:resource="http://purl.org/nemo/gufo#participatedIn"/>
+  </rdf:Description>
+</rdf:RDF>

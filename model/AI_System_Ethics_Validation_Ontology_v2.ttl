@@ -1,0 +1,951 @@
+@prefix : <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:AssessedSoftware a owl:Class ;
+    rdfs:label "Assessed Software"@en,
+        "Software avaliado"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Software gerado por IA que é mediado por ao menos uma avaliação de conformidade (CQ9)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :AIGeneratedSoftware [ a owl:Restriction ;
+                        owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+                        owl:someValuesFrom :ComplianceAssessment ] ) ] .
+
+:EthicsCommitteeAssessment a owl:Class ;
+    rdfs:label "Ethics-Committee Assessment"@en,
+        "Avaliação com comitê de ética"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Avaliação de conformidade que envolve um comitê de ética como avaliador (CQ10)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :ComplianceAssessment [ a owl:Restriction ;
+                        owl:onProperty :complianceAssessmentHasEthicsCommittee ;
+                        owl:someValuesFrom :EthicsCommittee ] ) ] .
+
+:FrameworkBasedCriterion a owl:Class ;
+    rdfs:label "Framework-Based Criterion"@en,
+        "Critério de origem em framework"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Critério ético estabelecido por um framework (CQ3, CQ4)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :EthicalCriterion [ a owl:Restriction ;
+                        owl:onProperty :establishes_1 ;
+                        owl:someValuesFrom :Framework ] ) ] .
+
+:GeneralPurposeDomain a owl:Class ;
+    rdfs:label "General-Purpose Domain"@en,
+        "Domínio de uso geral"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Domínio de uso geral (desenvolvimento de software, automação, audiovisual, geração de conteúdo). Classifica as subclasses primitivas correspondentes."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Domain :General ) ] .
+
+:HighRiskGenerativeAI a owl:Class ;
+    rdfs:label "High-Risk Generative AI"@en,
+        "IA generativa de risco alto ou crítico"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "IA generativa que possui um nível de risco Alto ou Crítico (CQ11)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :GenerativeAI [ a owl:Restriction ;
+                        owl:onProperty [ owl:inverseOf gufo:inheresIn ] ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:unionOf ( :High :Critical ) ] ] ) ] .
+
+:IndividualAppraiser a owl:Class ;
+    rdfs:label "Individual Appraiser"@en,
+        "Avaliador individual"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Avaliador que não é organização, isto é, profissional. Classifica Professional e seus papéis (CQ10)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Appraiser [ a owl:Class ;
+                        owl:complementOf :Organization ] ) ] .
+
+:LegislationBasedCriterion a owl:Class ;
+    rdfs:label "Legislation-Based Criterion"@en,
+        "Critério de origem legal"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Critério ético estabelecido por uma legislação (CQ3, CQ4)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :EthicalCriterion [ a owl:Restriction ;
+                        owl:onProperty :establishes_1 ;
+                        owl:someValuesFrom :Legislation ] ) ] .
+
+:NonConformingSoftware a owl:Class ;
+    rdfs:label "Non-Conforming Software"@en,
+        "Software não conforme"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Software gerado por IA mediado por ao menos uma avaliação com resultado 'Violado' (CQ8, CQ9)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :AIGeneratedSoftware [ a owl:Restriction ;
+                        owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+                        owl:someValuesFrom :ViolatingAssessment ] ) ] .
+
+:RegulatedDomain a owl:Class ;
+    rdfs:label "Regulated Domain"@en,
+        "Domínio setorial"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Domínio que também é um setor da indústria (saúde, financeiro, jurídico, educação). Classifica as subclasses primitivas correspondentes (CQ6, CQ7)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :Domain :Industry ) ] .
+
+:aplicabilidade_1 a :CriterionApplicability,
+        owl:NamedIndividual ;
+    rdfs:label "Aplicabilidade da privacidade à saúde"@pt ;
+    gufo:mediates :crit_privacidade,
+        :dominio_saude .
+
+:aplicacao_1 a :DomainApplication,
+        owl:NamedIndividual ;
+    rdfs:label "Aplicação do software de triagem"@pt ;
+    gufo:mediates :dominio_saude,
+        :sw_triagem .
+
+:applicableIn a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "applicable in"@en,
+        "aplicável em"@pt ;
+    rdfs:comment "Domínio ao qual um critério é aplicável."@pt ;
+    rdfs:domain :Domain ;
+    rdfs:range :ApplicableCriterion .
+
+:appliedIn a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "applied in"@en,
+        "aplicado em"@pt ;
+    rdfs:comment "Domínio em que um software está aplicado."@pt ;
+    rdfs:domain :Domain ;
+    rdfs:range :AppliedSoftware .
+
+:appraiserHasEthicalCriterion a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "avaliador tem critério"@pt ;
+    rdfs:comment "Critério ético considerado por um avaliador."@pt ;
+    rdfs:domain :Appraiser ;
+    rdfs:range :EthicalCriterion .
+
+:avaliacao_1 a :ComplianceAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Avaliação do software de triagem"@pt ;
+    gufo:mediates :GenAI_Alpha,
+        :resultado_1,
+        :sw_triagem ;
+    :complianceAssessmentHasEthicsCommittee :comite_1 ;
+    :complianceAssessmentHasQualityAnalyst :analista_1 .
+
+:avaliacao_2 a :ComplianceAssessment,
+        owl:NamedIndividual ;
+    rdfs:label "Avaliação do software de blog"@pt ;
+    gufo:mediates :GenAI_Beta,
+        :resultado_2,
+        :sw_blog ;
+    :complianceAssessmentHasQualityAnalyst :analista_1 .
+
+:complianceAssessmentHasGovernanceTeam a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem equipe de governança"@pt ;
+    rdfs:comment "Avaliação de conformidade com equipe de governança."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :GovernanceTeam .
+
+:complianceAssessmentHasRegulatoryBody a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem órgão regulador"@pt ;
+    rdfs:comment "Avaliação de conformidade com órgão regulador."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :RegulatoryBody .
+
+:complianceAssessmentHasSoftwareDeveloper a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem desenvolvedor"@pt ;
+    rdfs:comment "Avaliação de conformidade com desenvolvedor de software."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :SoftwareDeveloper .
+
+:complianceAssessmentHasSoftwareEngineer a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem engenheiro"@pt ;
+    rdfs:comment "Avaliação de conformidade com engenheiro de software."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :SoftwareEngineer .
+
+:crit_equidade a :Fairness,
+        owl:NamedIndividual ;
+    rdfs:label "Equidade (critério)"@pt ;
+    :establishes_1 :NIST_AI_RMF .
+
+:crit_transparencia a :Transparency,
+        owl:NamedIndividual ;
+    rdfs:label "Transparência (critério)"@pt ;
+    :establishes_1 :NIST_AI_RMF .
+
+:dominio_conteudo a :ContentGeneration,
+        owl:NamedIndividual ;
+    rdfs:label "Domínio geração de conteúdo"@pt ;
+    :appliedIn :sw_blog .
+
+:establishes a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "establishes (issuing instrument)"@en,
+        "estabelece (instrumento emissor)"@pt ;
+    rdfs:comment "Critério estabelecido por um instrumento emissor."@pt ;
+    rdfs:domain :EstablishedCriterion ;
+    rdfs:range :IssuingInstrument .
+
+:ethicalCriterionHasAiGeneratedSoftware a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "critério tem software"@pt ;
+    rdfs:comment "Critério ético associado a um software gerado por IA."@pt ;
+    rdfs:domain :EthicalCriterion ;
+    rdfs:range :AIGeneratedSoftware .
+
+:risco_alfa a :High,
+        owl:NamedIndividual ;
+    rdfs:label "Risco alto da IA Alfa"@pt ;
+    gufo:inheresIn :GenAI_Alpha .
+
+:risco_beta a :Low,
+        owl:NamedIndividual ;
+    rdfs:label "Risco baixo da IA Beta"@pt ;
+    gufo:inheresIn :GenAI_Beta .
+
+:toValidate a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "to validate"@en,
+        "para validar"@pt ;
+    rdfs:comment "Resultado de conformidade relativo ao software validado."@pt ;
+    rdfs:domain :ComplianceResult ;
+    rdfs:range :AIGeneratedSoftware .
+
+:uses_1 a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "uses"@en,
+        "usa"@pt ;
+    rdfs:comment "Avaliador usa software gerado por IA."@pt ;
+    rdfs:domain :Appraiser ;
+    rdfs:range :AIGeneratedSoftware .
+
+:Education a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Education"@en,
+        "Educação"@pt ;
+    rdfs:comment "Domínio setorial de educação."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :Industry .
+
+:Financial a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Financial"@en,
+        "Financeiro"@pt ;
+    rdfs:comment "Domínio setorial financeiro."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :Industry .
+
+:GovernanceTeam a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Governance Team"@en,
+        "Equipe de governança"@pt ;
+    rdfs:comment "Papel de organização responsável pela governança de IA."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Organization .
+
+:LGPD a :Legislation,
+        owl:NamedIndividual ;
+    rdfs:label "Lei Geral de Proteção de Dados (Lei 13.709/2018)"@pt .
+
+:Legal a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Legal"@en,
+        "Jurídico"@pt ;
+    rdfs:comment "Domínio setorial jurídico."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :Industry .
+
+:RegulatoryBody a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Regulatory Body"@en,
+        "Órgão regulador"@pt ;
+    rdfs:comment "Papel de organização com função regulatória."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Organization .
+
+:SoftwareDeveloper a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Software Developer"@en,
+        "Desenvolvedor de software"@pt ;
+    rdfs:comment "Papel de profissional que desenvolve software."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Professional .
+
+:SoftwareEngineer a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Software Engineer"@en,
+        "Engenheiro de software"@pt ;
+    rdfs:comment "Papel de profissional que projeta e engenha software."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Professional .
+
+:ViolatingAssessment a owl:Class ;
+    rdfs:label "Violating Assessment"@en,
+        "Avaliação com violação"@pt ;
+    dct:description "Classe OWL definida (auxiliar de inferência), sem estereótipo OntoUML correspondente."@pt ;
+    rdfs:comment "Avaliação de conformidade cujo resultado é 'Violado' (CQ8)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( :ComplianceAssessment [ a owl:Restriction ;
+                        owl:onProperty gufo:mediates ;
+                        owl:someValuesFrom :Violated ] ) ] .
+
+:comite_1 a :EthicsCommittee,
+        owl:NamedIndividual ;
+    rdfs:label "Comitê de ética 1"@pt .
+
+:complianceAssessmentHasEthicsCommittee a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem comitê de ética"@pt ;
+    rdfs:comment "Avaliação de conformidade com comitê de ética."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :EthicsCommittee .
+
+:resultado_1 a :Violated,
+        owl:NamedIndividual ;
+    rdfs:label "Resultado: violado"@pt ;
+    gufo:inheresIn :sw_triagem ;
+    :toValidate :sw_triagem .
+
+:resultado_2 a :Fulfilled,
+        owl:NamedIndividual ;
+    rdfs:label "Resultado: cumprido"@pt ;
+    gufo:inheresIn :sw_blog ;
+    :toValidate :sw_blog .
+
+:Accountability a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Accountability"@en,
+        "Responsabilização"@pt ;
+    rdfs:comment "Critério ético de responsabilização."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :EthicalCriterion .
+
+:Audiovisual a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Audiovisual"@en,
+        "Audiovisual"@pt ;
+    rdfs:comment "Domínio de uso geral: produção audiovisual."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :General .
+
+:CriterionApplicability a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Criterion Applicability"@en,
+        "Aplicabilidade do critério"@pt ;
+    rdfs:comment "Relator que vincula um critério ético a um domínio."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :Domain ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :ApplicableCriterion ;
+            owl:onProperty gufo:mediates ],
+        gufo:Relator .
+
+:DomainApplication a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Domain Application"@en,
+        "Aplicação em domínio"@pt ;
+    rdfs:comment "Relator que vincula um software a um domínio."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :AppliedSoftware ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :Domain ;
+            owl:onProperty gufo:mediates ],
+        gufo:Relator .
+
+:EstablishedCriterion a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Established Criterion"@en,
+        "Critério estabelecido"@pt ;
+    rdfs:comment "Papel do critério ético estabelecido por um instrumento normativo."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+            owl:someValuesFrom :NormativeAct ],
+        :EthicalCriterion .
+
+:GenAI_Alpha a :GenerativeAI,
+        owl:NamedIndividual ;
+    rdfs:label "IA generativa Alfa (fictícia)"@pt ;
+    gufo:participatedIn :geracao_1 .
+
+:GenAI_Beta a :GenerativeAI,
+        owl:NamedIndividual ;
+    rdfs:label "IA generativa Beta (fictícia)"@pt ;
+    gufo:participatedIn :geracao_2 .
+
+:Healthcare a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Healthcare"@en,
+        "Saúde"@pt ;
+    rdfs:comment "Domínio setorial de saúde."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :Industry .
+
+:IssuingInstrument a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Issuing Instrument"@en,
+        "Instrumento emissor"@pt ;
+    rdfs:comment "Papel do instrumento normativo que estabelece um critério."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+            owl:someValuesFrom :NormativeAct ],
+        :NormativeInstrument .
+
+:Medium a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Medium"@en,
+        "Médio"@pt ;
+    rdfs:comment "Nível de risco médio."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :RiskLevel .
+
+:NIST_AI_RMF a :Framework,
+        owl:NamedIndividual ;
+    rdfs:label "NIST AI Risk Management Framework 1.0"@pt .
+
+:NormativeAct a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Normative Act"@en,
+        "Ato normativo"@pt ;
+    rdfs:comment "Relator que vincula o instrumento normativo ao critério estabelecido."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :EstablishedCriterion ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :NormativeInstrument ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :EthicalCriterion ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :IssuingInstrument ;
+            owl:onProperty gufo:mediates ],
+        gufo:Relator .
+
+:SoftwareDevelopment a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Software Development"@en,
+        "Desenvolvimento de software"@pt ;
+    rdfs:comment "Domínio de uso geral: desenvolvimento de software."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :General .
+
+:TaskAutomation a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Task Automation"@en,
+        "Automação de tarefas"@pt ;
+    rdfs:comment "Domínio de uso geral: automação de tarefas."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :General .
+
+:analista_1 a :QualityAnalyst,
+        owl:NamedIndividual ;
+    rdfs:label "Analista de qualidade 1"@pt .
+
+:complianceAssessmentHasQualityAnalyst a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "tem analista de qualidade"@pt ;
+    rdfs:comment "Avaliação de conformidade com analista de qualidade."@pt ;
+    rdfs:domain :ComplianceAssessment ;
+    rdfs:range :QualityAnalyst .
+
+:crit_privacidade a :ApplicableCriterion,
+        :Privacy,
+        owl:NamedIndividual ;
+    rdfs:label "Privacidade (critério)"@pt ;
+    :establishes_1 :LGPD ;
+    :ethicalCriterionHasAiGeneratedSoftware :sw_triagem .
+
+:dominio_saude a :Healthcare,
+        owl:NamedIndividual ;
+    rdfs:label "Domínio saúde"@pt ;
+    :applicableIn :crit_privacidade ;
+    :appliedIn :sw_triagem .
+
+:establishes_1 a gufo:MaterialRelationshipType,
+        owl:NamedIndividual,
+        owl:ObjectProperty ;
+    rdfs:label "establishes (normative instrument)"@en,
+        "estabelece (instrumento normativo)"@pt ;
+    rdfs:comment "Critério ético estabelecido por um instrumento normativo."@pt ;
+    rdfs:domain :EthicalCriterion ;
+    rdfs:range :NormativeInstrument .
+
+:geracao_1 a :SoftwareGeneration,
+        owl:NamedIndividual ;
+    rdfs:label "Geração do software de triagem"@pt .
+
+:geracao_2 a :SoftwareGeneration,
+        owl:NamedIndividual ;
+    rdfs:label "Geração do software de blog"@pt .
+
+:ApplicableCriterion a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Applicable Criterion"@en,
+        "Critério aplicável"@pt ;
+    rdfs:comment "Critério ético aplicável a um domínio."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :EthicalCriterion .
+
+:Compliant a gufo:Phase,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Compliant"@en,
+        "Conforme"@pt ;
+    rdfs:comment "Fase do software gerado por IA que atende aos critérios éticos aplicáveis avaliados."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :AIGeneratedSoftware .
+
+:ContentGeneration a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Content Generation"@en,
+        "Geração de conteúdo"@pt ;
+    rdfs:comment "Domínio de uso geral: geração de conteúdo."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Domain,
+        :General .
+
+:Critical a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Critical"@en,
+        "Crítico"@pt ;
+    rdfs:comment "Nível de risco crítico."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :RiskLevel .
+
+:EthicsCommittee a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Ethics Committee"@en,
+        "Comitê de ética"@pt ;
+    rdfs:comment "Papel de organização que avalia questões éticas."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Organization .
+
+:Fairness a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Fairness"@en,
+        "Equidade"@pt ;
+    rdfs:comment "Critério ético de equidade."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :EthicalCriterion .
+
+:Framework a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Framework"@en,
+        "Framework"@pt ;
+    rdfs:comment "Instrumento normativo não legal, como guia ou estrutura de boas práticas."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :NormativeInstrument ;
+    owl:disjointWith :Legislation .
+
+:Fulfilled a gufo:Phase,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Fulfilled"@en,
+        "Cumprido"@pt ;
+    rdfs:comment "Fase do resultado de conformidade em que o critério foi atendido."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :ComplianceResult .
+
+:Low a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Low"@en,
+        "Baixo"@pt ;
+    rdfs:comment "Nível de risco baixo."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :RiskLevel .
+
+:NonCompliant a gufo:Phase,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Non-Compliant"@en,
+        "Não conforme"@pt ;
+    rdfs:comment "Fase do software gerado por IA que viola ao menos um critério ético aplicável."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :AIGeneratedSoftware .
+
+:Privacy a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Privacy"@en,
+        "Privacidade"@pt ;
+    rdfs:comment "Critério ético de privacidade."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :EthicalCriterion .
+
+:QualityAnalyst a gufo:Role,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Quality Analyst"@en,
+        "Analista de qualidade"@pt ;
+    rdfs:comment "Papel de profissional que analisa a qualidade do software."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf :complianceAssessmentHasQualityAnalyst ] ;
+            owl:someValuesFrom :ComplianceAssessment ],
+        :Professional .
+
+:Transparency a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Transparency"@en,
+        "Transparência"@pt ;
+    rdfs:comment "Critério ético de transparência."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :EthicalCriterion .
+
+:AppliedSoftware a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Applied Software"@en,
+        "Software aplicado"@pt ;
+    rdfs:comment "Software gerado por IA que está em uso em um domínio de aplicação."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :AIGeneratedSoftware .
+
+:ComplianceResult a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Compliance Result"@en,
+        "Resultado de conformidade"@pt ;
+    rdfs:comment "Modo intrínseco que expressa o resultado de uma avaliação (cumprido ou violado)."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf gufo:IntrinsicMode ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Fulfilled :Violated ) ] .
+
+:High a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "High"@en,
+        "Alto"@pt ;
+    rdfs:comment "Nível de risco alto."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :RiskLevel .
+
+:Legislation a gufo:SubKind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Legislation"@en,
+        "Legislação"@pt ;
+    rdfs:comment "Instrumento normativo de natureza legal."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :NormativeInstrument .
+
+:SoftwareGeneration a gufo:EventType,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Software Generation"@en,
+        "Geração de software"@pt ;
+    rdfs:comment "Evento em que uma IA generativa produz um software."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass :GenerativeAI ;
+            owl:onProperty [ owl:inverseOf gufo:participatedIn ] ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass :AIGeneratedSoftware ;
+            owl:onProperty [ owl:inverseOf gufo:wasCreatedIn ] ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        gufo:Event .
+
+:Violated a gufo:Phase,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Violated"@en,
+        "Violado"@pt ;
+    rdfs:comment "Fase do resultado de conformidade em que o critério foi violado."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :ComplianceResult .
+
+:sw_blog a :AppliedSoftware,
+        :Compliant,
+        owl:NamedIndividual ;
+    rdfs:label "Software gerador de posts (fictício)"@pt ;
+    gufo:wasCreatedIn :geracao_2 .
+
+:Appraiser a gufo:Category,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Appraiser"@en,
+        "Avaliador"@pt ;
+    rdfs:comment "Agente que avalia a conformidade do software gerado: profissional ou organização."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+            owl:someValuesFrom :ComplianceAssessment ],
+        gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Organization :Professional ) ] .
+
+:NormativeInstrument a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Normative Instrument"@en,
+        "Instrumento normativo"@pt ;
+    rdfs:comment "Documento que estabelece critérios éticos para sistemas de IA: legislação ou framework."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Framework :Legislation ) ] .
+
+:Organization a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Organization"@en,
+        "Organização"@pt ;
+    rdfs:comment "Avaliador pessoa jurídica ou coletivo."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Appraiser ;
+    owl:disjointWith :Professional .
+
+:Professional a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Professional"@en,
+        "Profissional"@pt ;
+    rdfs:comment "Avaliador pessoa física."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf :Appraiser .
+
+:General a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "General"@en,
+        "Uso geral"@pt ;
+    rdfs:comment "Domínio de uso geral, não setorial."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Audiovisual :ContentGeneration :SoftwareDevelopment :TaskAutomation ) ] .
+
+:Industry a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Industry"@en,
+        "Setor"@pt ;
+    rdfs:comment "Domínio setorial, em geral regulado."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf gufo:FunctionalComplex .
+
+:RiskLevel a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Risk Level"@en,
+        "Nível de risco"@pt ;
+    rdfs:comment "Modo intrínseco da IA generativa que expressa o nível de risco associado."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass :GenerativeAI ;
+            owl:onProperty gufo:inheresIn ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        gufo:IntrinsicMode ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Critical :High :Low :Medium ) ] .
+
+:sw_triagem a :AppliedSoftware,
+        :NonCompliant,
+        owl:NamedIndividual ;
+    rdfs:label "Software de triagem clínica (fictício)"@pt ;
+    gufo:wasCreatedIn :geracao_1 .
+
+:GenerativeAI a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Generative AI"@en,
+        "IA generativa"@pt ;
+    rdfs:comment "Sistema de IA generativa capaz de produzir artefatos de software a partir de instruções. Participa do evento de geração e porta um nível de risco."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass :SoftwareGeneration ;
+            owl:onProperty gufo:participatedIn ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :RiskLevel ;
+            owl:onProperty [ owl:inverseOf gufo:inheresIn ] ],
+        gufo:FunctionalComplex .
+
+:AIGeneratedSoftware a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "AI-Generated Software"@en,
+        "Software gerado por IA"@pt ;
+    rdfs:comment "Software cujo código foi produzido, total ou parcialmente, por uma IA generativa. É o objeto da validação ética e técnica."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onClass :SoftwareGeneration ;
+            owl:onProperty gufo:wasCreatedIn ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Compliant :NonCompliant ) ] .
+
+:EthicalCriterion a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Ethical Criterion"@en,
+        "Critério ético"@pt ;
+    rdfs:comment "Requisito ético a ser verificado no software gerado por IA."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Accountability :Fairness :Privacy :Transparency ) ] .
+
+:ComplianceAssessment a gufo:Kind,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Compliance Assessment"@en,
+        "Avaliação de conformidade"@pt ;
+    rdfs:comment "Relator que conecta o software gerado, a IA generativa de origem, o avaliador e o resultado da conformidade."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :GenerativeAI ;
+            owl:onProperty gufo:mediates ],
+        [ a owl:Restriction ;
+            owl:onProperty gufo:mediates ;
+            owl:someValuesFrom :AIGeneratedSoftware ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :QualityAnalyst ;
+            owl:onProperty :complianceAssessmentHasQualityAnalyst ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass :ComplianceResult ;
+            owl:onProperty gufo:mediates ],
+        gufo:Relator .
+
+:Domain a gufo:RoleMixin,
+        owl:Class,
+        owl:NamedIndividual ;
+    rdfs:label "Domain"@en,
+        "Domínio"@pt ;
+    rdfs:comment "Domínio de aplicação do software gerado. Determina quais critérios éticos são aplicáveis."@pt ;
+    rdfs:isDefinedBy <http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+            owl:someValuesFrom :CriterionApplicability ],
+        [ a owl:Restriction ;
+            owl:onProperty [ owl:inverseOf gufo:mediates ] ;
+            owl:someValuesFrom :DomainApplication ],
+        gufo:FunctionalComplex ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( :Audiovisual :ContentGeneration :Education :Financial :Healthcare :Legal :SoftwareDevelopment :TaskAutomation ) ] .
+
+<http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology> a owl:Ontology ;
+    dct:created "2026-12-09"^^xsd:date ;
+    dct:creator "José Neto" ;
+    dct:description "Ontologia de domínio (OntoUML/UFO, serializada em OWL via gUFO) sobre validação ética de software gerado por IA generativa."@pt ;
+    dct:language "pt-BR" ;
+    dct:title "Ontologia de Conformidade Ética de Software Gerado por IA"@pt ;
+    owl:imports gufo: ;
+    owl:versionInfo "0.2" .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Critical :High :Medium :Low ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Fulfilled :Violated ) .
+
+[] a owl:Restriction ;
+    owl:onClass :GenerativeAI ;
+    owl:onProperty [ owl:inverseOf gufo:inheresIn ] ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Industry :General ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Accountability :Fairness :Privacy :Transparency ) .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( :Compliant :NonCompliant ) .
+
+[] a owl:Restriction ;
+    owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass :RiskLevel ;
+    owl:onProperty gufo:inheresIn .
+
+[] a owl:Restriction ;
+    owl:onProperty gufo:mediates ;
+    owl:someValuesFrom :ComplianceAssessment .
+

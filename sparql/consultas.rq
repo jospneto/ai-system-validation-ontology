@@ -1,0 +1,32 @@
+# CQ1/CQ2: Quais são os critérios éticos (tipos) considerados e como se classificam?
+SELECT ?criterio ?rotulo WHERE { ?criterio rdfs:subClassOf :EthicalCriterion . ?criterio rdfs:label ?rotulo . FILTER(lang(?rotulo)='pt') FILTER(?criterio IN (:Transparency, :Fairness, :Privacy, :Accountability)) } ORDER BY ?rotulo
+
+# CQ3: Qual instrumento normativo estabelece cada critério?
+SELECT ?criterio ?instrumento WHERE { ?c :establishes_1 ?i . ?c rdfs:label ?criterio . ?i rdfs:label ?instrumento . FILTER(lang(?criterio)='pt' && lang(?instrumento)='pt') } ORDER BY ?criterio
+
+# CQ4: O instrumento que estabelece o critério é legislação ou framework? (via classes definidas)
+SELECT ?criterio ?origem WHERE { ?c a ?o . ?c rdfs:label ?criterio . ?o rdfs:label ?origem . FILTER(?o IN (:LegislationBasedCriterion, :FrameworkBasedCriterion)) FILTER(lang(?criterio)='pt' && lang(?origem)='pt') } ORDER BY ?criterio
+
+# CQ6: Em qual domínio cada software gerado por IA é aplicado?
+SELECT ?software ?dominio WHERE { ?d :appliedIn ?s . ?s rdfs:label ?software . ?d rdfs:label ?dominio . FILTER(lang(?software)='pt' && lang(?dominio)='pt') } ORDER BY ?software
+
+# CQ7: Quais critérios são aplicáveis a cada domínio?
+SELECT ?dominio ?criterio WHERE { ?d :applicableIn ?c . ?d rdfs:label ?dominio . ?c rdfs:label ?criterio . FILTER(lang(?dominio)='pt' && lang(?criterio)='pt') }
+
+# CQ8/CQ9: Quais softwares foram avaliados como não conformes (resultado 'Violado')? (classe definida NonConformingSoftware, inferida)
+SELECT ?software WHERE { ?s a :NonConformingSoftware . ?s rdfs:label ?software . FILTER(lang(?software)='pt') }
+
+# CQ9: Qual é o resultado da avaliação de conformidade de cada software?
+SELECT ?software ?resultado WHERE { ?a a :ComplianceAssessment . ?a gufo:mediates ?s . ?s gufo:wasCreatedIn ?z . ?a gufo:mediates ?r . ?r a ?cls . ?cls rdfs:subClassOf :ComplianceResult . ?s rdfs:label ?software . ?cls rdfs:label ?resultado . FILTER(lang(?software)='pt' && lang(?resultado)='pt') FILTER(?cls IN (:Fulfilled, :Violated)) } ORDER BY ?software
+
+# CQ10: Quais agentes avaliaram cada software? (analista de qualidade e comitê de ética)
+SELECT ?software ?avaliador WHERE { ?a a :ComplianceAssessment . ?a gufo:mediates ?s . ?s gufo:wasCreatedIn ?z . ?a ?p ?av . FILTER(?p IN (:complianceAssessmentHasQualityAnalyst, :complianceAssessmentHasEthicsCommittee)) ?s rdfs:label ?software . ?av rdfs:label ?avaliador . FILTER(lang(?software)='pt' && lang(?avaliador)='pt') } ORDER BY ?software ?avaliador
+
+# CQ11: Qual é o nível de risco de cada IA generativa?
+SELECT ?ia ?risco WHERE { ?r gufo:inheresIn ?g . ?g a :GenerativeAI . ?g rdfs:label ?ia . ?r a ?cls . ?cls rdfs:subClassOf :RiskLevel . ?cls rdfs:label ?risco . FILTER(lang(?ia)='pt' && lang(?risco)='pt') } ORDER BY ?ia
+
+# CQ11b: Quais IAs generativas são de risco alto ou crítico? (classe definida HighRiskGenerativeAI, inferida)
+SELECT ?ia WHERE { ?g a :HighRiskGenerativeAI . ?g rdfs:label ?ia . FILTER(lang(?ia)='pt') }
+
+# CQ12: Qual IA generativa gerou cada software?
+SELECT ?software ?ia WHERE { ?g a :GenerativeAI . ?g gufo:participatedIn ?e . ?s gufo:wasCreatedIn ?e . ?s rdfs:label ?software . ?g rdfs:label ?ia . FILTER(lang(?software)='pt' && lang(?ia)='pt') } ORDER BY ?software

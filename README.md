@@ -12,15 +12,25 @@ Ontologia de fundamentação (OntoUML/UFO) para validação ética e de conformi
   - `Ethical Criteria View.jpg` — tipos de critério ético e instrumentos normativos.
   - `Compliance Analysis Results View.jpg` — resultado da avaliação de conformidade.
   - `Domain Software View.jpg` — domínios de aplicação do software gerado por IA.
-- `model/` — exportações do modelo:
+- `model/` — modelo e ontologia:
   - `AI System Ethics Validation Ontology.json` — exportação JSON (OntoUML Schema, via ontouml-js/OLED ou ferramenta equivalente).
-  - `AI System Ethics Validation Ontology.ttl` — exportação em gUFO (OWL/Turtle), gerada a partir do modelo OntoUML.
+  - `AI System Ethics Validation Ontology.ttl` — exportação gUFO original (OWL/Turtle), gerada a partir do modelo OntoUML. **Contém 33 classes insatisfatíveis** (ver [Modelo OWL v2](#modelo-owl-v2)); mantida como registro da exportação.
+  - `AI_System_Ethics_Validation_Ontology_v2.ttl` / `.rdf` — **ontologia OWL v2 corrigida**: sem problemas lógicos, com classes definidas, anotações e indivíduos ilustrativos.
 - `docs/` — documentação complementar:
-  - `Documento de Especificação de Requisitos.pdf` — ORSD da ontologia (versão PDF).
+  - `Documento de Especificação de Requisitos (v2).pdf` — **ORSD v2** (atualizado conforme feedbacks do professor).
+  - `Relatorio_Validacao_OWL.md` — diagnóstico da exportação original e verificação dos critérios da atividade "Modelo OWL".
+- `sparql/` — consultas SPARQL das questões de competência (para colar no Protégé) e seus resultados:
+  - `consultas.rq` — as 11 consultas.
+  - `Consultas_SPARQL_e_Resultados.md` — consultas com descrição e resultados.
+- `owlready2_sparql/` — execução das consultas com OwlReady2 (HermiT):
+  - `consultas_owlready2.py` — carrega a ontologia, roda o reasoner e executa as consultas.
+  - `reasoning_copy.owl` — cópia da ontologia usada só para raciocínio (ver [Consultas SPARQL](#consultas-sparql)).
+  - `resultados_sparql.md` — resultados gerados pelo script, em tabelas.
 
 ## Documentação
 
-- [ORSD — Documento de Especificação de Requisitos](https://docs.google.com/document/d/1ffh350ql3VRR-RyRwtUG0XIKUOtVKItY-1K3-VgVsHA/edit?usp=sharing): objetivo, escopo, usuários finais, casos de uso, requisitos funcionais (questões de competência CQ1–CQ6), requisitos não funcionais (RNF1–RNF3) e pré-glossário de termos que fundamentam esta ontologia. Versão em PDF no repositório: [`docs/Documento de Especificação de Requisitos.pdf`](<docs/Documento de Especificação de Requisitos.pdf>).
+- **ORSD v2** — [`docs/Documento de Especificação de Requisitos (v2).pdf`](<docs/Documento de Especificação de Requisitos (v2).pdf>). Contém: propósito; escopo (ontologia de **domínio**, nível de referência OntoUML/UFO e nível operacional OWL 2 + SPARQL, abrangência e fora do escopo); linguagens de especificação e implementação (OntoUML, gUFO, OWL 2, SPARQL, OWLready2/Python); **usuários pretendidos**; casos de uso UC1–UC5; requisitos não funcionais, incluindo os **requisitos FAIR** (*findable, accessible, interoperable, reusable*); requisitos funcionais como **12 questões de competência (CQ1–CQ12)**, derivadas da literatura (AIRO, AI-EO, ObRE, TAIMM) e ainda sem validação com stakeholders; pré-glossário (44 termos); referências.
+- **ORSD v1** (versão anterior): [documento no Google Docs](https://docs.google.com/document/d/1ffh350ql3VRR-RyRwtUG0XIKUOtVKItY-1K3-VgVsHA/edit?usp=sharing) (CQ1–CQ6, RNF1–RNF3).
 
 ## Sobre o modelo
 
@@ -99,6 +109,58 @@ Relações do diagrama e sua exportação:
 
 > Nota: alguns nomes de elementos no Visual Paradigm têm TAB inicial ou quebra de linha final (ex. `"\tRisk Level"`, `"Applied Software\n"`), que a exportação leva para os `name` do JSON e os `rdfs:label` do TTL. Esses espaços foram removidos nos dois arquivos. Ao reexportar, repetir a correção ou ajustar os nomes no modelo.
 
+## Modelo OWL v2
+
+IRI da ontologia: `http://www.semanticweb.org/netop/ontologies/2026/11/ai-ethics-validation-ontology` (importa o gUFO).
+
+### Problemas encontrados na exportação original
+
+O reasoner (HermiT e Pellet) acusou **33 classes insatisfatíveis** em `model/AI System Ethics Validation Ontology.ttl` (ex.: AI-Generated Software, Generative AI, Compliance Assessment, Appraiser, Domain e subclasses). A causa eram três restrições com a relação do gUFO na direção errada:
+
+- `Appraiser ⊑ gufo:mediates some ComplianceAssessment` — `mediates` tem domínio `gufo:Relator`; o correto é `inverse(gufo:mediates)`.
+- `GenerativeAI ⊑ gufo:inheresIn min 1 RiskLevel` — `inheresIn` tem domínio `gufo:Aspect`; o correto é `inverse(gufo:inheresIn)`.
+- `RiskLevel ⊑ inverse(gufo:inheresIn) exactly 1 GenerativeAI` — invertida; o correto é `gufo:inheresIn exactly 1 GenerativeAI`.
+
+Removendo apenas essas restrições, o reasoner passa a 0 classes insatisfatíveis. **Se o modelo no Visual Paradigm não for corrigido, uma nova exportação reintroduz o erro.**
+
+### O que a v2 acrescenta
+
+- **Correções** das três restrições acima.
+- **Disjunções** adicionais: Compliant/Non-Compliant, Fulfilled/Violated, níveis de risco e Industry/General.
+- **10 classes definidas** (`owl:equivalentClass` com restrições), sem estereótipo OntoUML correspondente: `HighRiskGenerativeAI`, `AssessedSoftware`, `ViolatingAssessment`, `NonConformingSoftware`, `EthicsCommitteeAssessment`, `LegislationBasedCriterion`, `FrameworkBasedCriterion`, `RegulatedDomain`, `GeneralPurposeDomain`, `IndividualAppraiser`. O reasoner as usa para classificar classes primitivas (ex.: Healthcare, Financial, Legal, Education em `RegulatedDomain`) e indivíduos (ex.: o software de triagem em `NonConformingSoftware`).
+- **Anotações**: rótulos em português e inglês e `rdfs:comment` em todas as classes e propriedades; metadados da ontologia (título, descrição, criador, versão).
+- **Indivíduos ilustrativos** (fictícios): duas IAs generativas, dois softwares, avaliações e resultados, domínios de saúde e geração de conteúdo, critérios e instrumentos (LGPD, NIST AI RMF).
+- **Rótulos** limpos (sem TAB ou quebra de linha).
+
+### Validação
+
+| Critério da atividade | Situação |
+| --- | --- |
+| Serialização OntoUML → gUFO → OWL | Atendido (importa o gUFO) |
+| Classes primitivas e definidas | Atendido |
+| Definidas classificam primitivas ou instâncias | Atendido |
+| Anotações das classes | Atendido |
+| ≥ 5 questões do ORSD em SPARQL, com resultados | 11 consultas em `sparql/` e `owlready2_sparql/` |
+| Sem problemas lógicos após o reasoner | Consistente, 0 classes insatisfatíveis (HermiT e Pellet) |
+
+### Consultas SPARQL
+
+As consultas cobrem CQ1–CQ4 e CQ6–CQ12. Algumas (CQ4, CQ8/CQ9, CQ11b) dependem das classes definidas e só retornam resultado com o reasoner ligado. Para reexecutá-las com o OwlReady2 (requer Python 3, Java e `pip install owlready2`):
+
+```
+cd owlready2_sparql
+python consultas_owlready2.py
+```
+
+O script gera `resultados_sparql.md` na mesma pasta. `owlready2_sparql/reasoning_copy.owl` é uma cópia usada só para raciocínio (gUFO embutido, `xsd:date` trocado por `xsd:dateTime` porque o HermiT não aceita `xsd:date`, e partições `disjointUnionOf` do gUFO expandidas). A ontologia oficial é a de `model/`.
+
+### Limitações conhecidas
+
+- O modelo não liga o resultado a um critério específico: a CQ8 é respondida só no nível do software. A CQ5 (critérios equivalentes entre instrumentos) não é respondível.
+- As CQs vêm da literatura; falta validá-las com stakeholders.
+- Os indivíduos são ilustrativos, não avaliações reais.
+- O IRI ainda não é persistente e não há licença definida (relevante para FAIR).
+
 ## Visualização (WebVOWL)
 
 A exportação gUFO pode ser explorada interativamente no [WebVOWL](https://service.tib.eu/webvowl/): [`AI System Ethics Validation Ontology.ttl` no WebVOWL](https://service.tib.eu/webvowl/#file=AI%20System%20Ethics%20Validation%20Ontology.ttl).
@@ -119,3 +181,5 @@ Esse JSON é a fonte de verdade estrutural do modelo — a partir dele são gera
 
 - Modelagem: OntoUML (Visual Paradigm / OntoUML Plugin).
 - Exportação para gUFO: ontouml-js ou OLED.
+- Edição e raciocínio OWL: Protégé (Pellet, HermiT).
+- Consultas e scripts: SPARQL, Python, OwlReady2.
